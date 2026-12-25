@@ -23,6 +23,9 @@
 ;;auto bracket pairing
 (electric-pair-mode 1)
 
+;;files always end with a newline
+(setq require-final-newline t)
+
 ;;show trailing whitespaces
 (setq-default show-trailing-whitespace t)
 
@@ -36,6 +39,8 @@
 ;;window settings
 ;;use ctrl+x + 3 to split horizontally.
 
+;;changing yes or no to y or n in minibuffer
+(fset 'yes-or-no-p 'y-or-n-p)
 
 ;;use a variable for path.
 (setq path "~/.emacs.d/themes/")
@@ -46,4 +51,3 @@
 
 ;;load theme remember to name the theme and file to be same.
 (load-theme 'doom t)
-
