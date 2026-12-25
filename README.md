@@ -1,12 +1,14 @@
 # Emacs Config
 
-My minimal GNU Emacs configuration for **C#, C++, C, JavaScript, and TypeScript**.
+My personal GNU Emacs configuration for **C#, C++, C, JavaScript, and TypeScript**.
 
-The goal is to keep Emacs simple, lightweight, and productive with only the essential tools needed for everyday development.
+The goal is to build a lightweight, keyboard-driven development environment with a custom visual theme and only the essential tools required for everyday development.
 
 ## Features
 
-- Minimal configuration with no unnecessary customization.
+- Custom **Doctor Doom-inspired theme**.
+- Minimal configuration without unnecessary customization.
+- Built-in Emacs functionality wherever possible.
 - Eglot for Language Server Protocol (LSP) integration.
 - Magit for Git version control.
 - Support for C, C++, C#, JavaScript, and TypeScript.
@@ -16,17 +18,26 @@ The goal is to keep Emacs simple, lightweight, and productive with only the esse
 
 Keep the configuration simple and understand every customization instead of relying on a prebuilt configuration framework.
 
+Prioritize learning Emacs fundamentals and built-in capabilities before introducing external packages.
+
+Every addition should serve a purpose and be something I understand.
+
 ## Setup
 
 1. Install GNU Emacs.
 2. Clone this repository.
 3. Apply the configuration to your Emacs setup.
 4. Install the required language servers and development tools for your languages.
+5. Install external packages as needed.
 
 ## Status
 
-Work in progress. The configuration will evolve as I learn Emacs and identify tools that improve my workflow.
+Work in progress.
 
-The final Emacs should look something like this.
+The configuration is being developed incrementally, starting with the visual theme, followed by editor behaviour, window and buffer management, usability, and development tooling.
 
-<img width="1536" height="1024" alt="Stark Theme" src="https://github.com/user-attachments/assets/d093be6a-70f4-464e-bc99-27539075047f" />
+## Theme Preview
+*Doctor Doom-inspired Emacs theme.*
+
+The final Emacs setup should look something like this:
+![Doom-Theme](preview.png)_
