@@ -37,6 +37,7 @@ Work in progress.
 The configuration is being developed incrementally, starting with the visual theme, followed by editor behaviour, window and buffer management, usability, and development tooling.
 
 ## Theme Preview
+
 *Doctor Doom-inspired Emacs theme.*
 
 The final Emacs setup should look something like this:
