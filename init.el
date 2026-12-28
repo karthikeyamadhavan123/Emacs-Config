@@ -71,3 +71,15 @@
 (add-to-list 'package-archives
              '("melpa" . "https://melpa.org/packages/") t)
 
+(package-initialize)
+
+(unless package-archive-contents
+  (package-refresh-contents))
+
+(require 'use-package)
+(setq use-package-always-ensure t)
+
+;; Magit - Git interface
+(use-package magit
+  :ensure t
+  :bind ("C-c g" . magit-status))
