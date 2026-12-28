@@ -49,5 +49,25 @@
 ;;so you can delete the theme folder.
 (add-to-list 'custom-theme-load-path path)
 
+;;add packages path
+(add-to-list 'custom-theme-load-path "~/.emacs.d/package")
+
 ;;load theme remember to name the theme and file to be same.
 (load-theme 'doom t)
+
+;; Compilation
+(global-set-key (kbd "C-c c") #'compile)
+(global-set-key (kbd "C-c k") #'kill-compilation)
+
+;; Shell
+(global-set-key (kbd "C-c s") #'shell)
+
+;; Error navigation
+(global-set-key (kbd "M-n") #'next-error)
+(global-set-key (kbd "M-p") #'previous-error)
+
+;;load packages
+(require 'package)
+(add-to-list 'package-archives
+             '("melpa" . "https://melpa.org/packages/") t)
+
